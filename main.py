@@ -11,7 +11,8 @@ set_site_information(
     author="Vaishnavi Singh",
     description="Perform stoichiometry calculations using a reaction.",
     sources="",
-    planning=["plan.pdf", "design.pdf"],
+    planning=["https://docs.google.com/document/d/1gvr1qRknv1ZsXy6Hv05x3wkKune52WrOO3Iwh_iGKEo/edit?usp=sharing", 
+              "https://docs.google.com/document/d/10jtf7PdfW2J2mm-52SChvgKNESmhXUzc8524kC59WAM/edit?usp=sharing"],
     links=[]
 )
 hide_debug_information()
